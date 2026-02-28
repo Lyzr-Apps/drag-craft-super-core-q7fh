@@ -1,0 +1,43 @@
+{
+  "agent_name": "Site Export Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "site_name": { "type": "string" },
+      "file_tree": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "path": { "type": "string" },
+            "type": { "type": "string" },
+            "description": { "type": "string" }
+          },
+          "required": ["path", "type", "description"],
+          "additionalProperties": false
+        }
+      },
+      "files": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "filename": { "type": "string" },
+            "content": { "type": "string" },
+            "language": { "type": "string" }
+          },
+          "required": ["filename", "content", "language"],
+          "additionalProperties": false
+        }
+      },
+      "build_summary": { "type": "string" },
+      "total_pages": { "type": "number" },
+      "total_files": { "type": "number" }
+    },
+    "required": ["site_name", "file_tree", "files", "build_summary", "total_pages", "total_files"],
+    "additionalProperties": false
+  }
+}

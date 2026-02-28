@@ -1,0 +1,64 @@
+{
+  "agent_name": "Site Generator Agent",
+  "agent_id": "69a31b34629da6ce2d9b05ba",
+  "description": "Takes business description, industry, desired pages, and template preference as input. Generates complete page structures with section layouts, placeholder content, headings, CTAs, and component suggestions for each page. Outputs structured JSON representing the site architecture.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "site_name": "string",
+    "template_style": "string",
+    "pages": [
+      {
+        "page_name": "string",
+        "slug": "string",
+        "sections": [
+          {
+            "section_type": "string",
+            "heading": "string",
+            "subheading": "string",
+            "content": "string",
+            "cta_text": "string",
+            "cta_url": "string",
+            "layout": "string",
+            "items": [
+              {
+                "title": "string",
+                "description": "string",
+                "icon_suggestion": "string"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "example_response": {
+    "site_name": "sample string",
+    "template_style": "sample string",
+    "pages": [
+      {
+        "page_name": "sample string",
+        "slug": "sample string",
+        "sections": [
+          {
+            "section_type": "sample string",
+            "heading": "sample string",
+            "subheading": "sample string",
+            "content": "sample string",
+            "cta_text": "sample string",
+            "cta_url": "sample string",
+            "layout": "sample string",
+            "items": [
+              {
+                "title": "sample string",
+                "description": "sample string",
+                "icon_suggestion": "sample string"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

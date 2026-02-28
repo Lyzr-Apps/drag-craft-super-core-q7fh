@@ -1,0 +1,56 @@
+{
+  "agent_name": "Site Export Agent",
+  "agent_id": "69a31b3489a7585c80443923",
+  "description": "Takes the finalized site structure and content, compiles it into clean, semantic HTML5, responsive CSS, and minimal JS. Structures output as a downloadable static site package with proper file organization.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "site_name": "string",
+    "file_tree": [
+      {
+        "path": "string",
+        "type": "string",
+        "description": "string"
+      }
+    ],
+    "files": [
+      {
+        "filename": "string",
+        "content": "string",
+        "language": "string"
+      }
+    ],
+    "build_summary": "string",
+    "total_pages": "number",
+    "total_files": "number"
+  },
+  "example_response": {
+    "site_name": "sample string",
+    "file_tree": [
+      {
+        "path": "sample string",
+        "type": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "files": [
+      {
+        "filename": "sample string",
+        "content": "sample string",
+        "language": "sample string"
+      }
+    ],
+    "build_summary": "sample string",
+    "total_pages": 0,
+    "total_files": 0
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

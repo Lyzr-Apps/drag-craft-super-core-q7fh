@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "site_generator": {
+      "agent_id": "69a31b34629da6ce2d9b05ba",
+      "name": "Site Generator Agent"
+    },
+    "seo_optimizer": {
+      "agent_id": "69a31b347452fc0731a6392a",
+      "name": "SEO Optimizer Agent"
+    },
+    "site_export": {
+      "agent_id": "69a31b3489a7585c80443923",
+      "name": "Site Export Agent",
+      "file_output": true
+    }
+  }
+}

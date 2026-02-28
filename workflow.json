@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "site_generator",
+      "type": "Agent",
+      "label": "Site Generator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "seo_optimizer",
+      "type": "Agent",
+      "label": "SEO Optimizer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "site_export",
+      "type": "Agent",
+      "label": "Site Export Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "site_generator"
+    },
+    {
+      "source": "site_generator",
+      "target": "seo_optimizer"
+    },
+    {
+      "source": "seo_optimizer",
+      "target": "site_export"
+    }
+  ]
+}

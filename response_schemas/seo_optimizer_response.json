@@ -1,0 +1,60 @@
+{
+  "agent_name": "SEO Optimizer Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "pages_seo": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "page_name": { "type": "string" },
+            "slug": { "type": "string" },
+            "meta_title": { "type": "string" },
+            "meta_description": { "type": "string" },
+            "og_title": { "type": "string" },
+            "og_description": { "type": "string" },
+            "og_type": { "type": "string" },
+            "heading_recommendations": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "alt_text_suggestions": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "seo_tips": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "seo_score": { "type": "number" }
+          },
+          "required": ["page_name", "slug", "meta_title", "meta_description", "og_title", "og_description", "og_type", "heading_recommendations", "alt_text_suggestions", "seo_tips", "seo_score"],
+          "additionalProperties": false
+        }
+      },
+      "sitemap_structure": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "url": { "type": "string" },
+            "priority": { "type": "string" },
+            "changefreq": { "type": "string" }
+          },
+          "required": ["url", "priority", "changefreq"],
+          "additionalProperties": false
+        }
+      },
+      "overall_tips": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    },
+    "required": ["pages_seo", "sitemap_structure", "overall_tips"],
+    "additionalProperties": false
+  }
+}

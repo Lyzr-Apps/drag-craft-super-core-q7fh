@@ -1,0 +1,74 @@
+{
+  "agent_name": "SEO Optimizer Agent",
+  "agent_id": "69a31b347452fc0731a6392a",
+  "description": "Analyzes all page content and structure. Generates optimized meta titles, meta descriptions, Open Graph tags, heading hierarchy recommendations, alt-text suggestions for images, and XML sitemap structure. Provides actionable SEO improvement tips.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pages_seo": [
+      {
+        "page_name": "string",
+        "slug": "string",
+        "meta_title": "string",
+        "meta_description": "string",
+        "og_title": "string",
+        "og_description": "string",
+        "og_type": "string",
+        "heading_recommendations": [
+          "string"
+        ],
+        "alt_text_suggestions": [
+          "string"
+        ],
+        "seo_tips": [
+          "string"
+        ],
+        "seo_score": "number"
+      }
+    ],
+    "sitemap_structure": [
+      {
+        "url": "string",
+        "priority": "string",
+        "changefreq": "string"
+      }
+    ],
+    "overall_tips": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "pages_seo": [
+      {
+        "page_name": "sample string",
+        "slug": "sample string",
+        "meta_title": "sample string",
+        "meta_description": "sample string",
+        "og_title": "sample string",
+        "og_description": "sample string",
+        "og_type": "sample string",
+        "heading_recommendations": [
+          "sample string"
+        ],
+        "alt_text_suggestions": [
+          "sample string"
+        ],
+        "seo_tips": [
+          "sample string"
+        ],
+        "seo_score": 0
+      }
+    ],
+    "sitemap_structure": [
+      {
+        "url": "sample string",
+        "priority": "sample string",
+        "changefreq": "sample string"
+      }
+    ],
+    "overall_tips": [
+      "sample string"
+    ]
+  }
+}

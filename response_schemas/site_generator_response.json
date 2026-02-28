@@ -1,0 +1,57 @@
+{
+  "agent_name": "Site Generator Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "site_name": { "type": "string" },
+      "template_style": { "type": "string" },
+      "pages": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "page_name": { "type": "string" },
+            "slug": { "type": "string" },
+            "sections": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "section_type": { "type": "string" },
+                  "heading": { "type": "string" },
+                  "subheading": { "type": "string" },
+                  "content": { "type": "string" },
+                  "cta_text": { "type": "string" },
+                  "cta_url": { "type": "string" },
+                  "layout": { "type": "string" },
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "title": { "type": "string" },
+                        "description": { "type": "string" },
+                        "icon_suggestion": { "type": "string" }
+                      },
+                      "required": ["title", "description", "icon_suggestion"],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": ["section_type", "heading", "subheading", "content", "cta_text", "cta_url", "layout", "items"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": ["page_name", "slug", "sections"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["site_name", "template_style", "pages"],
+    "additionalProperties": false
+  }
+}
